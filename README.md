@@ -8,7 +8,10 @@ Ce projet a été réalisé dans le cadre du TP d'initiation à Git et GitHub af
 - Réaliser au moins 5 commits réguliers et explicites sur un dépôt distant GitHub.
 
 ## Fonctionnalités réalisées
-- Structure initiale du projet Java (en cours de développement).
+- Initialisation de l'architecture du projet Java sous NetBeans et configuration du `.gitignore`.
+- Création de la classe modèle `Tache` (gestion du titre, de la priorité et du statut d'avancement).
+- Gestion et affichage d'une liste dynamique de tâches (`ArrayList<Tache>`) dans la classe principale `TPGithub`.
+- Calcul et affichage du bilan statistique des tâches terminées.
 
 ## Technologies utilisées
 - Java (Apache NetBeans)
