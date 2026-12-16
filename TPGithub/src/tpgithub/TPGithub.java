@@ -21,13 +21,20 @@ public class TPGithub {
         listeTaches.add(new Tache("Développer les classes Java", "Haute"));
         listeTaches.add(new Tache("Rédiger le fichier README.md", "Moyenne"));
 
-        // Marquer la première tâche comme terminée
+        // Marquer les deux premières tâches comme terminées
         listeTaches.get(0).marquerTerminee();
+        listeTaches.get(1).marquerTerminee();
 
         System.out.println("=== Liste des tâches du projet ===");
+        int nbTerminees = 0;
         for (Tache t : listeTaches) {
             System.out.println(t);
+            if (t.isTerminee()) {
+                nbTerminees++;
+            }
         }
+
+        System.out.println("\nBilan : " + nbTerminees + " tâche(s) terminée(s) sur " + listeTaches.size() + ".");
     }
     
 }
