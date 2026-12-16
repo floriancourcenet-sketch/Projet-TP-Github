@@ -16,3 +16,8 @@ Ce projet a été réalisé dans le cadre du TP d'initiation à Git et GitHub af
 ## Technologies utilisées
 - Java (Apache NetBeans)
 - Git et GitHub
+
+## Comment ouvrir et exécuter le projet
+1. Cloner le dépôt : `git clone https://github.com/floriancourcenet-sketch/Projet-TP-Github.git`
+2. Ouvrir **Apache NetBeans**, cliquer sur **File > Open Project...** et sélectionner le dossier `TPGithub`.
+3. Lancer le programme avec la touche **F6** (ou le bouton vert **Run Project**) pour afficher la liste des tâches et le bilan dans la console.
